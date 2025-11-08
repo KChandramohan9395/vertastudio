@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verta Studio — Web Design & Branding for UK Small Businesses</title>
+    <meta name="description" content="UK-managed, India-powered websites & design. Transparent packages from £499. Launch in 7 days.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Verta Studio — Web Design & Branding for UK Small Businesses">
+    <meta property="og:description" content="UK-managed, India-powered websites & design. Transparent packages from £499. Launch in 7 days.">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/0F62FE/ffffff?text=Verta+Studio">
+    <meta property="og:type" content="website">
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Verta Studio",
+      "description": "Web Design & Branding for UK Small Businesses",
+      "url": "https://vertastudio.co.uk",
+      "areaServed": "Rugby, UK",
+      "priceRange": "£499-£999"
+    }
+    </script>
+    
+    <style>
+        /* CSS Variables */
+        :root {
+            --brand: #0F62FE;
+            --brand-2: #111827;
+            --accent: #22C55E;
+            --muted: #6B7280;
+            --bg: #F8FAFC;
+            --card: #FFFFFF;
+            --border: #E5E7EB;
+            --radius: 14px;
+            --shadow: 0 10px 30px rgba(0,0,0,.06);
+            --font: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        }
+        
+        /* Reset & Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font);
+            color: var(--brand-2);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        /* Header */
+        header {
+            background: var(--card);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: box-shadow 0.3s ease;
+        }
+        
+        header.scrolled {
+            box-shadow: var(--shadow);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--brand);
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            color: var(--brand-2);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--brand);
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 14px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+        
+        .btn:focus {
+            outline: 3px solid var(--brand);
+            outline-offset: 2px;
+        }
+        
+        .btn-primary {
+            background: var(--brand);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #0D52D4;
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: var(--brand);
+            border-color: var(--brand);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--brand);
+            color: white;
+        }
+        
+        .btn-accent {
+            background: var(--accent);
+            color: white;
+        }
+        
+        .btn-accent:hover {
+            background: #1DA84E;
+            transform: translateY(-2px);
+        }
+        
+        /* Section */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            font-size: 38px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 16px;
+            color: var(--brand-2);
+        }
+        
+        .section-subtitle {
+            font-size: 18px;
+            text-align: center;
+            color: var(--muted);
+            margin-bottom: 48px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Hero */
+        .hero {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #F8FAFC 0%, #E8F1FF 100%);
+        }
+        
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .hero h1 {
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            color: var(--brand-2);
+        }
+        
+        .hero p {
+            font-size: 20px;
+            color: var(--muted);
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: 420px;
+            border-radius: var(--radius);
+            object-fit: cover;
+            box-shadow: var(--shadow);
+        }
+        
+        /* Trust Bar */
+        .trust-bar {
+            background: white;
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .trust-bar p {
+            color: var(--muted);
+            margin-bottom: 24px;
+            font-size: 16px;
+        }
+        
+        .trust-logos {
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+            opacity: 0.5;
+        }
+        
+        .trust-logos img {
+            height: 40px;
+            filter: grayscale(100%);
+        }
+        
+        /* Cards */
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 32px;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-3px);
+        }
+        
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        
+        .service-card {
+            text-align: center;
+        }
+        
+        .service-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+        
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 16px;
+            color: var(--brand-2);
+        }
+        
+        .service-card ul {
+            list-style: none;
+            color: var(--muted);
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        
+        .service-card li {
+            padding: 8px 0;
+            padding-left: 24px;
+            position: relative;
+        }
+        
+        .service-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+        
+        .service-card a {
+            color: var(--brand);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        /* Packages */
+        .packages {
+            background: white;
+        }
+        
+        .packages-intro {
+            text-align: center;
+            color: var(--muted);
+            margin-bottom: 48px;
+            font-size: 18px;
+        }
+        
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-bottom: 32px;
+        }
+        
+        .package-card {
+            position: relative;
+        }
+        
+        .package-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: var(--accent);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        
+        .package-card h3 {
+            font-size: 28px;
+            margin-bottom: 12px;
+            color: var(--brand-2);
+        }
+        
+        .package-price {
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--brand);
+            margin-bottom: 24px;
+        }
+        
+        .package-card ul {
+            list-style: none;
+            margin-bottom: 28px;
+        }
+        
+        .package-card li {
+            padding: 12px 0;
+            color: var(--brand-2);
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .package-card li:last-child {
+            border-bottom: none;
+        }
+        
+        .addons {
+            text-align: center;
+            color: var(--muted);
+            font-size: 15px;
+            padding: 24px;
+            background: var(--bg);
+            border-radius: var(--radius);
+        }
+        
+        /* Portfolio */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        
+        .portfolio-item img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            margin-bottom: 16px;
+        }
+        
+        .portfolio-item h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: var(--brand-2);
+        }
+        
+        .portfolio-item p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+        
+        .portfolio-item a {
+            color: var(--brand);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        /* Process */
+        .process {
+            background: white;
+        }
+        
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+        }
+        
+        .process-step {
+            text-align: center;
+            position: relative;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--brand);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        
+        .process-step h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: var(--brand-2);
+        }
+        
+        .process-step p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+        
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        
+        .testimonial-card {
+            text-align: center;
+        }
+        
+        .stars {
+            color: #FFC107;
+            font-size: 20px;
+            margin-bottom: 16px;
+        }
+        
+        .testimonial-card p {
+            font-style: italic;
+            color: var(--brand-2);
+            margin-bottom: 20px;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--brand-2);
+            font-style: normal;
+        }
+        
+        .testimonial-role {
+            color: var(--muted);
+            font-size: 14px;
+        }
+        
+        /* About */
+        .about {
+            background: white;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .about-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .about-text h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: var(--brand-2);
+        }
+        
+        .about-text p {
+            color: var(--muted);
+            margin-bottom: 24px;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+        
+        .about-text ul {
+            list-style: none;
+        }
+        
+        .about-text li {
+            padding: 10px 0;
+            padding-left: 28px;
+            position: relative;
+            color: var(--brand-2);
+        }
+        
+        .about-text li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--brand);
+            font-weight: bold;
+        }
+        
+        /* FAQ */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+        
+        .faq-item h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: var(--brand-2);
+        }
+        
+        .faq-item p {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+        
+        /* Contact */
+        .contact {
+            background: white;
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+        }
+        
+        .contact-info h2 {
+            font-size: 36px;
+            margin-bottom: 16px;
+            color: var(--brand-2);
+        }
+        
+        .contact-info p {
+            color: var(--muted);
+            margin-bottom: 32px;
+            font-size: 17px;
+        }
+        
+        .contact-details {
+            color: var(--brand-2);
+            line-height: 2;
+        }
+        
+        .contact-details a {
+            color: var(--brand);
+            text-decoration: none;
+        }
+        
+        .contact-form {
+            background: var(--bg);
+            padding: 40px;
+            border-radius: var(--radius);
+        }
+        
+        .form-group {
+            margin-bottom: 24px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--brand-2);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-family: var(--font);
+            font-size: 15px;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--brand);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--brand-2);
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-brand h3 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+        
+        .footer-brand p {
+            color: #9CA3AF;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #9CA3AF;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-social {
+            display: flex;
+            gap: 16px;
+            font-size: 24px;
+        }
+        
+        .footer-social a {
+            color: #9CA3AF;
+            transition: color 0.2s;
+        }
+        
+        .footer-social a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #374151;
+            color: #9CA3AF;
+            font-size: 14px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 42px;
+            }
+            
+            .services-grid,
+            .packages-grid,
+            .portfolio-grid,
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .process-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .hero-cta {
+                flex-direction: column;
+            }
+            
+            .services-grid,
+            .packages-grid,
+            .portfolio-grid,
+            .process-steps,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-social {
+                justify-content: center;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Verta Studio</a>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#packages">Packages</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact" class="btn btn-primary">Get a Free Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div>
+                    <h1>Beautiful. Functional. Affordable.</h1>
+                    <p>Websites & design for UK small businesses — UK-managed, India-powered, delivered in 7 days.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+                        <a href="#packages" class="btn btn-secondary">See Packages</a>
+                    </div>
+                </div>
+                <div>
+                    <img src="https://via.placeholder.com/600x420/0F62FE/ffffff?text=Modern+Website" alt="Laptop showing modern website" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+        <div class="container">
+            <p>Trusted by startups, salons, builders & local cafes across the UK.</p>
+            <div class="trust-logos">
+                <img src="https://via.placeholder.com/120x40/E5E7EB/6B7280?text=Logo+1" alt="Client logo">
+                <img src="https://via.placeholder.com/120x40/E5E7EB/6B7280?text=Logo+2" alt="Client logo">
+                <img src="https://via.placeholder.com/120x40/E5E7EB/6B7280?text=Logo+3" alt="Client logo">
+                <img src="https://via.placeholder.com/120x40/E5E7EB/6B7280?text=Logo+4" alt="Client logo">
+                <img src="https://via.placeholder.com/120x40/E5E7EB/6B7280?text=Logo+5" alt="Client logo">
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Everything your business needs to shine online and offline</p>
+            <div class="services-grid">
+                <div class="card service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Design & Build</h3>
+                    <ul>
+                        <li>WordPress/Shopify setup</li>
+                        <li>Mobile-first responsive design</li>
+                        <li>SEO-ready structure</li>
+                    </ul>
+                    <a href="#packages">Learn more →</a>
+                </div>
+                <div class="card service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Branding & Logo</h3>
+                    <ul>
+                        <li>3 unique concepts</li>
+                        <li>Multiple revision rounds</li>
+                        <li>Complete brand kit delivery</li>
+                    </ul>
+                    <a href="#packages">Learn more →</a>
+                </div>
+                <div class="card service-card">
+                    <div class="service-icon">📐</div>
+                    <h3>Graphic Design</h3>
+                    <ul>
+                        <li>Social media templates</li>
+                        <li>Posters & flyers</li>
+                        <li>Menus & business materials</li>
+                    </ul>
+                    <a href="#packages">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2 class="section-title">Transparent Pricing</h2>
+            <p class="packages-intro">50% upfront, 50% on launch. No hidden fees.</p>
+            <div class="packages-grid">
+                <div class="card package-card">
+                    <h3>Starter</h3>
+                    <div class="package-price">£499</div>
+                    <ul>
+                        <li>3 pages (Home/About/Contact)</li>
+                        <li>Mobile responsive</li>
+                        <li>Contact form & basic SEO</li>
+                        <li>7-day delivery</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="width: 100%;">Choose Starter</a>
+                </div>
+                <div class="card package-card">
+                    <span class="package-badge">Most Popular</span>
+                    <h3>Business</h3>
+                    <div class="package-price">£699</div>
+                    <ul>
+                        <li>5–7 pages + CMS (WordPress)</li>
+                        <li>Speed & SEO setup, Analytics</li>
+                        <li>2 rounds of revisions</li>
+                        <li>Launch support + 14-day aftercare</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-accent" style="width: 100%;">Choose Business</a>
+                </div>
+                <div class="card package-card">
+                    <h3>E-commerce</h3>
+                    <div class="package-price">£999</div>
+                    <ul>
+                        <li>Shopify/WooCommerce setup</li>
+                        <li>Payments & 10 products</li>
+                        <li>Shipping/tax basics</li>
+                        <li>30-day aftercare</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="width: 100%;">Choose E-commerce</a>
+                </div>
+            </div>
+            <div class="addons">
+                Add-ons: Logo £149 • SEO £299 • Maintenance £199/mo
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Our Work</h2>
+            <p class="section-subtitle">Recent projects we're proud of</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/420x280/0F62FE/ffffff?text=Oak+%26+Ivy+Bakery" alt="Oak & Ivy Bakery website">
+                    <h4>Oak & Ivy Bakery</h4>
+                    <p>WordPress + Elementor</p>
+                    <a href="#">View mock →</a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/420x280/22C55E/ffffff?text=Urban+Salon" alt="Urban Salon website">
+                    <h4>Urban Salon</h4>
+                    <p>Shopify + Booking System</p>
+                    <a href="#">View mock →</a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/420x280/0F62FE/ffffff?text=BuildRight+Contractors" alt="BuildRight Contractors website">
+                    <h4>BuildRight Contractors</h4>
+                    <p>WordPress + Custom Design</p>
+                    <a href="#">View mock →</a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/420x280/22C55E/ffffff?text=The+Corner+Cafe" alt="The Corner Cafe website">
+                    <h4>The Corner Cafe</h4>
+                    <p>WordPress + WooCommerce</p>
+                    <a href="#">View mock →</a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/420x280/0F62FE/ffffff?text=FitLife+Studio" alt="FitLife Studio website">
+                    <h4>FitLife Studio</h4>
+                    <p>Custom HTML + CSS</p>
+                    <a href="#">View mock →</a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://via.placeholder.com/420x280/22C55E/ffffff?text=Green+Thumb+Landscaping" alt="Green Thumb Landscaping website">
+                    <h4>Green Thumb Landscaping</h4>
+                    <p>WordPress + Portfolio Gallery</p>
+                    <a href="#">View mock →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title">How We Work</h2>
+            <p class="section-subtitle">A simple, proven process from idea to launch</p>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Discover</h3>
+                    <p>30-min call to understand your goals & gather content checklist</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Design</h3>
+                    <p>We create wireframes & style for your approval</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Build</h3>
+                    <p>Develop responsive pages with SEO setup</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Launch & Support</h3>
+                    <p>Handover with 14–30 day aftercare</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Clients Say</h2>
+            <p class="section-subtitle">Real feedback from real businesses</p>
+            <div class="testimonials-grid">
+                <div class="card testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Verta Studio delivered our bakery website in just 6 days. Professional, responsive, and amazing value. Highly recommend!"</p>
+                    <div class="testimonial-author">Sarah Mitchell</div>
+                    <div class="testimonial-role">Owner, Oak & Ivy Bakery</div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The team understood exactly what we needed. Communication was clear, timelines were met, and the result exceeded expectations."</p>
+                    <div class="testimonial-author">James Peterson</div>
+                    <div class="testimonial-role">Director, BuildRight Contractors</div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Great experience from start to finish. They made the whole process easy and our new site has already brought in more customers."</p>
+                    <div class="testimonial-author">Emma Clarke</div>
+                    <div class="testimonial-role">Manager, Urban Salon</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div>
+                    <img src="https://via.placeholder.com/400x400/0F62FE/ffffff?text=Sudharshan+V" alt="Sudharshan Venkatesh, Founder" class="about-image">
+                </div>
+                <div class="about-text">
+                    <h2>Your local creative partner, globally powered.</h2>
+                    <p>We're based in Rugby, UK, with a trusted India delivery team. You get UK communication, Indian efficiency, and fair pricing. Founded by Sudharshan Venkatesh, we believe quality design shouldn't break the bank.</p>
+                    <p>Every project is managed personally from the UK, ensuring you always have a local point of contact who understands your market.</p>
+                    <ul>
+                        <li>UK contact & communication</li>
+                        <li>Clear timelines & transparent pricing</li>
+                        <li>NDA & white-label services available</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Everything you need to know</p>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>How long does a website take?</h3>
+                    <p>Most websites go live in 7–10 working days from project kick-off. E-commerce sites may take up to 14 days depending on complexity.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What do you need from us?</h3>
+                    <p>Your logo, text content, and images. We provide a detailed content checklist during our discovery call to make the process smooth.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you write content?</h3>
+                    <p>Yes! We offer add-on copywriting packages if you need help crafting compelling website copy.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you host & maintain websites?</h3>
+                    <p>Yes. We offer optional maintenance packages at £199/month, including hosting, updates, backups, and technical support.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can you migrate my old site?</h3>
+                    <p>Absolutely. We'll review your current site, assess the scope, and provide a migration quote.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How do payments work?</h3>
+                    <p>50% upfront to start the project, 50% on launch. All invoices are in GBP. We accept bank transfer and major credit cards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Let's build something great.</h2>
+                    <p>Tell us about your project — we'll reply within 24 hours.</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> <a href="mailto:info@vertastudio.co.uk">info@vertastudio.co.uk</a></p>
+                        <p><strong>WhatsApp:</strong> <a href="https://wa.me/447123456789">+44 7123 456789</a></p>
+                        <p><strong>Location:</strong> Rugby, UK</p>
+                    </div>
+                </div>
+                <div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Budget</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select budget range</option>
+                                <option value="<500">&lt;£500</option>
+                                <option value="500-1k">£500–£1k</option>
+                                <option value="1k-2k">£1k–£2k</option>
+                                <option value="2k+">£2k+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-accent" style="width: 100%;">Get My Free Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Verta Studio</h3>
+                    <p>Web • Branding • Graphics</p>
+                </div>
+                <div>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Verta Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Sticky header shadow on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 0) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
